@@ -10,7 +10,8 @@ Welcome to the BAE305-SP25-Lab10 wiki!
 The goal of this lab was to develop user-friendly code that can efficiently locate specific information within a messy database, clean the data, and display the results. Using AI, we created a map that pinpoints station locations, maps of multiple characteristics, and created an app integrating those two features, all based on existing stream data from USGS. Finally, we created a repository on GitHub to store the lab report, which is saved as a wiki.
 
 # Materials
-- no specific materials were necessary for this lab, other than access to a reliable AI site
+- No specific materials were necessary for this lab, other than access to a reliable AI site.
+- We used ChatGPT AI and Gemini AI 
 
 # Methods
 ## Assembly Procedures
