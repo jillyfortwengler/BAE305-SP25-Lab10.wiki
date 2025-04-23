@@ -18,21 +18,21 @@ The goal of this lab was to develop user-friendly code that can efficiently loca
 
 **Part 1**
 1. The goal of this part of the lab was to learn how to use the Python library to access a .csv file. To begin, we downloaded a file named station.csv from USGS.
-2. While looking at the contents of the file, we noted each heading and the types of information stored in the database. We noted headings such as ______.
-3. We then prompted ChatGPT 4.0_______ to generate a Python function that can access the database, filters by the name of the water quality measurement site and display information for the location of all sites without repeating.
-4. Finally, we prompted ChatGPT 4.0 ____ to create a map with pinpoints of the location of each station in the database.
+2. While looking at the contents of the file, we noted each heading and the types of information stored in the database. We noted headings such as monitoring location identifier, latitude, longitude, and more.
+3. We then prompted ChatGPT -o3- mini-high to generate a Python function that can access the database, filters by the name of the water quality measurement site and display information for the location of all sites without repeating.
+4. Finally, we prompted ChatGPT -o3- mini-high to create a map with pinpoints of the location of each station in the database.
 
 **Part 2**
 1. The goal of part 2 of the lab was to access a different database that included water quality test results for each location. To start, we downloaded a file named narrowresult.csv from USGS.
-2. While examining the file, we noted the information it contained. It held results of water quality tests such as __________.
-3. We then prompted ChatGPT 4.0______ to generate a function in Python that could reference the database, filter for a desired water characteristic, and present results in a line plot. Each water quality measurement site was represented by a different color line, the x-axis represented time, and the y-axis represented the measured values.
+2. While examining the file, we noted the information it contained. It held results of water quality tests such as dissolved oxygen, pH, turbidity, and more.
+3. We then prompted ChatGPT -o3- mini-high to generate a function in Python that could reference the database, filter for a desired water characteristic, and present results in a line plot. Each water quality measurement site was represented by a different color line, the x-axis represented time, and the y-axis represented the measured values.
 4. Finally, we modified the code so that we could ask for two characteristics simultaneously.
 
 **Part 3**
 1. The goal of the final part of lab 10 was to develop a Streamlit app that allows a user to upload the station.csv and narrowresult.csv databases and search for contaminants. To begin, we set up a Streamlit environment on streamlit.io.
 2. Next, we created a new repository on GitHub, and created a file called streamlit_app.py.
 3. On Streamlit, we created an app with a main file path that led to the file we created on GitHub.
-4. Then, we prompted ChatGPT ____ to create an app for Streamlit that could use the information in the databases to search for a specific contaminant, define a range of values and dates to search from, then update the map with the locations of sites that match the search criteria. Additionally, we wanted it to show time trends of the contaminant in all the stations shown on the map.
+4. Then, we prompted Gemini Flash 2.0 to create an app for Streamlit that could use the information in the databases to search for a specific contaminant, define a range of values and dates to search from, then update the map with the locations of sites that match the search criteria. Additionally, we wanted it to show time trends of the contaminant in all the stations shown on the map.
 
 ## Test Equipment
 - a computer with internet access
@@ -41,13 +41,22 @@ The goal of this lab was to develop user-friendly code that can efficiently loca
 ## Test Procedures
 
 **Part 1**
-1. 
+1. To test whether or not our function was working properly, we would first run our code in Microsoft Visual Studio.
+2. Then, we would observe whether or not our Python function displayed the information it was supposed to. We wanted our function to display all location information for the water quality measurement sites and create a map that pinpoints the location of each station. 
+3. If our code was unsuccessful, we would prompt ChatGPT to alter our code to fix the failures we noticed. During our first couple iterations, our code would not output a map. Thus, we spent a lot of time perfecting how to structure AI prompts.
+4. We continued this process until the code ran without mistakes.
 
 **Part 2**
-1. 
+1. To test our Python function, we would run our code in Microsoft Visual Studio.
+2. Next, we would observe the output of the code and see if it matched our criteria. We wanted our code to access our database, filter for desired water characteristics, and plot the results. Each site needed to be represented by a different color. The y-axis needed to represent the measured values and the x-axis needed to represent time.
+3. If after running the code, it did not perform correctly, we would then prompt ChatGPT to modify our code based on where it failed.
+4. We would continue this process until our code was successful.
 
 **Part 3**
-1. To test our Streamlit app, we would use the Simple Browser window to run our app. We would then observe what parts of our app were not meeting the criteria that we told ChatGPT ____ to include. We initially ran into an issue where _____.
+1. To test our Streamlit app, we would use the Simple Browser window to run our app. 
+2. We would then observe what parts of our app were not meeting the criteria that we told Gemini Flash 2.0 to include. Our app was supposed to reference the two databases to find a specified contaminant based on a defined range. It would then display a map of those sites and a trend over time of the contaminant.
+3. If our app did not run properly, we would ask Gemini to correct its mistakes. We initially ran into an issue where our app would show every data point for a contaminant rather than only the points within the defined range. Thus, we asked Gemini to fix it with prompts that specified the problem.
+4. We continued this iterative process until our app ran correctly.
 
 # Test Results
 
@@ -421,7 +430,7 @@ else:
 
 ```
 
-XXXXXX URL FOR APP
+Unfortunately due to GITHub suspending Abbie's account for "suspicious activity", we no longer have a link for the StreamLit website. 
 
 # Discussion
 
