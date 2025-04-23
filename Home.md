@@ -124,7 +124,7 @@ The file created by this code is linked in our repository, and an image of the g
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-10/blob/main/Part%201%20Map.png">
 </p>
 <p align="center">
-  <em>Figure X: Map of Station Locations</em>
+  <em>Figure 1: Map of Station Locations</em>
 </p>
 
 **Part 2**
@@ -263,14 +263,14 @@ The following images show the graphs created by running the above code.
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-10/blob/main/Graph%20with%201%20characteristic.png">
 </p>
 <p align="center">
-  <em>Figure X: Generated Graph With One Characteristic</em>
+  <em>Figure 2: Generated Graph With One Characteristic</em>
 </p>
 
 <p align="center">
 <img width=50% src="https://github.com/natwillett/BAE305-SP25-Lab-10/blob/main/Graph%20with%202%20characteristics.png">
 </p>
 <p align="center">
-  <em>Figure X: Generated Graph With Two Characteristics</em>
+  <em>Figure 3: Generated Graph With Two Characteristics</em>
 </p>
 
 **Part 3**
