@@ -7,7 +7,7 @@ Welcome to the BAE305-SP25-Lab10 wiki!
 
 # Introduction
 
-The goal of this lab was to develop user-friendly code that can efficiently locate specific information within a messy database, clean the data, and display the results. Using AI, we created a map that pinpoints station locations, maps of multiple characteristics, and created an app integrating those two features, all based on existing stream data from USGS. Finally, we created a repository on GitHub to store the lab report, which is saved as a wiki.
+The goal of this lab was to develop a user-friendly code that can efficiently locate specific information within a messy database, clean the data, and display the results. Using AI, we created a map that pinpoints station locations, maps of multiple characteristics, and created an app integrating those two features, all based on existing stream data from USGS. Finally, we created a repository on GitHub to store the lab report, which is saved as a wiki.
 
 # Materials
 - No specific materials were necessary for this lab, other than access to a reliable AI site.
@@ -441,9 +441,9 @@ In part 1, we looked at how to use pandas library to work with the USGS station 
 
 In part 2, we needed to parse a much larger dataset containing water quality results. We used python to filter for specific contaminants and visualize trends over time, we observed how data-driven insights can be generated quickly and effectively. Graphing the data revealed spatial and temporal patterns in water quality. After we created the one characteristic graph, we asked ChatGPT to modify the code to show two characteristics at once. Both graphs created by this part are shown in test results above. 
 
-In part 3, we integrated part 1 and part 2 into a web-based data exploration tool using steamlit. This not only showcased the practical application of AI-assisted development but also emphasized the importance of user interface design in scientific communication. This app development provides an example of how modern tools can make complex data more accessible to a wide range of users, including researchers, stakeholders, and the general public. 
+In part 3, we integrated part 1 and part 2 into a web-based data exploration tool using streamlit. This not only showcased the practical application of AI-assisted development but also emphasized the importance of user interface design in scientific communication. This app development provides an example of how modern tools can make complex data more accessible to a wide range of users, including researchers, stakeholders, and the general public. 
 
 Overall, this lab emphasized the growing role of AI and open-source tools in the field of biosystems and environmental engineering. By engaging directly with data, automating complex filtering processes, and building interactive dashboards, we learned how computational tools can enhance decision-making and environmental monitoring in a practical, scalable way.
 
 # Conclusion
-
+This lab taught us how to use new Artificial Intelligence technology to organize large files of data. We utilized the AI for Python code to help us create a website that can filter our data and produce graphs based upon that filtered data. Within this website we also included a map that shows the locations of the different sites. The AI platform was able to produce the required code needed while we worked on debugging the website. We had to use two different Ai platforms during this lab to help us. Gemini worked better for our debugging later in the lab as the program got more complex. We had to work well with streamlit as well as each other to ensure every aspect of the code worked as we ran it through AI and checked it on streamlit. 
